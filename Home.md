@@ -18,8 +18,8 @@ Topics - doc modules, used to populate user stories and guides
 * [[Logger Module]]
 * [[DataStore Module]]
 * [[DataSync Modules]]
-** [[DataSync Client Module]]
-** [[DataSync Cloud Module]]
+  * [[DataSync Client Module]]
+  * [[DataSync Cloud Module]]
 Community Support
 * [[WebApi Module]]
 
