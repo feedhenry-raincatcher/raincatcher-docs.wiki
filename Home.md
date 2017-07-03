@@ -18,9 +18,10 @@ Topics - doc modules, used to populate user stories and guides
 * [[WFM Module]]
 * [[Logger Module]]
 * [[DataStore Module]]
-* [[DataSync Modules]]
-  * [[DataSync Client Module]]
-  * [[DataSync Cloud Module]]
+* [[DataSync Modules]] - assembly
+  * [[DataSync Client Module]] - reference
+  * [[DataSync Cloud Module]] - reference
+* [[Keycloak Module]] - reference
 * [[Offline Authentication]] - concept
 * [[Introduction to Keycloak]] - 
 * [[Provisioning Keycloak]] - procedure
