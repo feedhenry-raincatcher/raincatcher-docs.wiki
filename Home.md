@@ -10,6 +10,7 @@ Guides - created from topics to satisfy requirements for 'documentation'
 User Stories - created from topics to satisfy typical user requirements
 * [[Creating a RainCatcher Project]]
 * [[Running the RainCatcher Demo Project]]
+* [[Integrating Keycloak with WFM]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[RainCatcher Architecture]]
@@ -20,6 +21,16 @@ Topics - doc modules, used to populate user stories and guides
 * [[DataSync Modules]]
   * [[DataSync Client Module]]
   * [[DataSync Cloud Module]]
+* [[Offline Authentication]] - concept
+* [[Introduction to Keycloak]] - 
+* [[Provisioning Keycloak]] - procedure
+* [[Including the wfm-auth-keycloak package in your App]] - procedure
+
+
+
+
+
+
 
 Community Support
 * [[WebApi Module]]
