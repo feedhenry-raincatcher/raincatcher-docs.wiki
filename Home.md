@@ -10,7 +10,8 @@ Guides - created from topics to satisfy requirements for 'documentation'
 User Stories - created from topics to satisfy typical user requirements
 * [[Creating a RainCatcher Project]]
 * [[Running the RainCatcher Demo Project]]
-* [[Integrating Keycloak with WFM]]
+* [[Integrating Keycloak with Raincatcher]]
+* [[Using the Raincatcher Logger Module]]
 
 Topics - doc modules, used to populate user stories and guides
 * [[RainCatcher Architecture]]
