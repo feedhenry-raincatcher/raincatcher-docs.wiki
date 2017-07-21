@@ -6,7 +6,13 @@ Users can use their own loggers by wrapping them into provided class. By default
 There are two modules provide Bunyan and Console loggers implementations.
 
 == Bunyan Logger
-_Note: As with npm Bunyan you can set different log levels._
+_Note: As with npm Bunyan you can set different log levels. The logger command takes four levels of logging._
+
+* string 'debug'
+* string 'info'
+* string 'warn'
+* string 'error'
+
 [source,javascript]
 ----
 
@@ -27,7 +33,6 @@ _Note :Console logger by default is set to `warn`. Four log levels can be set_
 * LogLevel.WARN or string 'warn'
 * LogLevel.ERROR or string 'error'
 
-=== Implementation
 [source,javascript]
 ----
 
