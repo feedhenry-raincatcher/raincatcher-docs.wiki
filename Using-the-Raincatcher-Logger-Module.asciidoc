@@ -1,7 +1,8 @@
 [#using_the_raincatcher_logger]
 = Using the RainCatcher Logger
 
-RainCatcher Logger can be set to use any level the underlying npm libraries (bunyan, loglevel)
+RainCatcher Logger can be set to use any level the underlying npm libraries
+(https://www.npmjs.com/package/bunyan#levels[bunyan], https://www.npmjs.com/package/loglevel#documentation[loglevel])
 support. The logger command can only be set to the supported logger levels.
 
 == logger levels
