@@ -18,7 +18,7 @@ _Note: As with npm Bunyan you can set different log levels. The logger command t
 
   import {BunyanLogger, logger, setLogger} from '@raincatcher/logger';
 
-  const log = new BunyanLogger({name: 'index', level:'info' });;
+  const log = new BunyanLogger({name: 'index', level:'info' });
   setLogger(log);
 
   logger.info('This log will render with BunyanLogger');

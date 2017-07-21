@@ -16,7 +16,7 @@ There are four settable levels for the RainCatcher Logger Module
 * error (50)
 
 Log levels are set as part of individual logger command.
-
+[source,javascript]
     logger.debug('This log will render debug level');
     logger.info('This log will render info level');
     logger.warn('This log will render warn level');
