@@ -22,5 +22,5 @@ Log levels are set as part of individual logger command.
     logger.warn('This log will render warn level');
     logger.error('This log will render error level');
 
-So setting logger to example `warn` will render any logger statements `warn` or `error`.
-Setting the level to `debug` will render all logger statements.
+So setting logger to example `warn` will render any logger statements `warn` and `error`.
+Setting the level to `debug` will render debug level and above i.e. all logger statements.
