@@ -3,7 +3,7 @@
 
 This module creates logging facade for node.js based applications that is used by all RainCatcher modules.
 Users can use their own loggers by wrapping them into provided class. By default the logger is not set.
-There are Two modules provide Bunyan and Console loggers implementations.
+There are two modules provide Bunyan and Console loggers implementations.
 
 == Bunyan Logger
 _Note: As with npm Bunyan you can set different log levels._
@@ -20,7 +20,14 @@ _Note: As with npm Bunyan you can set different log levels._
 ----
 
 == Console Logger
-_Note :Console logger by default is set to `warn`._
+_Note :Console logger by default is set to `warn`. Four log levels can be set_
+
+* LogLevel.DEBUG or string 'debug'
+* LogLevel.INFO or string 'info'
+* LogLevel.WARN or string 'warn'
+* LogLevel.ERROR or string 'error'
+
+=== Implementation
 [source,javascript]
 ----
 
