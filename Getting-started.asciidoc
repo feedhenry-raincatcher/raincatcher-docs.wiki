@@ -1,4 +1,5 @@
 = RainCatcher Getting Started
+
 Feedhenry RainCatcher Core Repository
 
 == Developing
@@ -20,8 +21,8 @@ Check your Node.JS version running `node -v`
 
 == Repository folder structure
 
-This repository contains many subpackages managed through https://lernajs.io/[ Lerna ],
-and they're contained in the following directories:
+This repository contains many subpackages managed through https://lernajs.io/[Lerna],
+and they are contained in the following directories:
 
 * *client/*
 - Front-end packages, from API clients to user interface modules
@@ -121,12 +122,12 @@ image::img/js-completion.png[]
 See the example on [templates/js] for more information also for reusing the unit test suites
 from JavaScript code.
 
-### Publishing modules
+=== Publishing modules
 
 Before publishing the typescript modules, do a manual compilation step via `npm run build` on
 the root of the repository.
 
-### Repository commands
+=== Repository commands
 
  `npm run test` - run unit tests
 
